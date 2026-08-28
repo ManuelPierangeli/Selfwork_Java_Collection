@@ -1,0 +1,7 @@
+{
+    "java.project.sourcePaths": [
+        "es_02/src",
+        "es_01/src",
+        "es_03/es_03/src"
+    ]
+}
